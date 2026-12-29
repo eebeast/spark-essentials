@@ -68,3 +68,20 @@ If you have changes to suggest to this repo, either
 - submit a GitHub issue
 - tell me in the course Q/A forum
 - submit a pull request!
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `project/` | Project directory |
+| `spark-cluster/` | Project directory |
+| `sql/` | Project directory |
+| `src/` | Application source code |
+| `build.sbt` | Scala build configuration |
+| `docker-clean.bat` | Project file |
+| `docker-clean.sh` | Source code |
+| `docker-compose.yml` | Configuration or deployment manifest |
+| `HadoopWindowsUserSetup.md` | Documentation or learning notes |
+| `log4j.properties` | Project file |
+| `psql.bat` | Project file |
+| `psql.sh` | Source code |
